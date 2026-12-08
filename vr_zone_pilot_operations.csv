@@ -1,0 +1,17 @@
+Session_ID,Phase,Time_Block,Booking_Channel,Play_Mode,Group_Size,Hourly_Rate_INR,Refreshment_Combo,Play_Minutes,Reset_Buffer_Min,Turnaround_Delayed,CSAT_Score
+S001,Pre_Modification,16:00-20:30,Walk_In,Solo,1,150,0,45,0,1,3
+S002,Pre_Modification,16:00-20:30,Walk_In,Solo,1,150,0,60,0,1,2
+S003,Pre_Modification,20:30-00:30,Walk_In,Multiplayer,2,140,0,60,0,1,3
+S004,Pre_Modification,20:30-00:30,Walk_In,Solo,1,150,0,30,0,0,3
+S005,Pre_Modification,00:30-04:00,Walk_In,Multiplayer,2,140,0,60,0,1,2
+S006,Pre_Modification,16:00-20:30,Walk_In,Solo,1,150,0,45,0,1,3
+S007,Pre_Modification,20:30-00:30,Walk_In,Solo,1,150,0,60,0,0,3
+S008,Pre_Modification,00:30-04:00,Walk_In,Solo,1,150,0,45,0,1,2
+S009,Post_Modification,16:00-20:30,Mobile_Slot,Multiplayer,3,70,1,50,10,0,5
+S010,Post_Modification,16:00-20:30,Mobile_Slot,Multiplayer,4,70,1,50,10,0,5
+S011,Post_Modification,16:00-20:30,Walk_In,Solo,1,70,0,50,10,0,4
+S012,Post_Modification,20:30-00:30,Mobile_Slot,Multiplayer,4,80,1,50,10,0,5
+S013,Post_Modification,20:30-00:30,Mobile_Slot,Multiplayer,3,80,1,50,10,0,5
+S014,Post_Modification,20:30-00:30,Mobile_Slot,Solo,1,100,0,50,10,0,4
+S015,Post_Modification,00:30-04:00,Mobile_Slot,Multiplayer,4,80,1,50,10,0,5
+S016,Post_Modification,00:30-04:00,Mobile_Slot,Multiplayer,2,90,1,50,10,1,4
