@@ -2,7 +2,7 @@
 
 > **Role:** Market Research, Product Strategy & Operations Modeling  
 > **Stack:** Python (`pandas`, `matplotlib`), SQL, Google Forms, Service Operations Design  
-> **Portfolio Case Study:** [Read the full write-up on Notion](YOUR_NOTION_PAGE_LINK)
+> **Portfolio Case Study:** [Read the full write-up on Notion](https://app.notion.com/p/4309dcddf9d380819ab7fcb5b9d2ef02?source=copy_link)
 
 ---
 
